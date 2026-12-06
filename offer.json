@@ -17,8 +17,8 @@
   },
   "offer": {
     "eyebrow": "LIMITED SPOTS · PREVIEW",
-    "headline": "Put Grace on your phones before the next busy week.",
-    "subhead": "Conquest AI sets up Grace, your AI receptionist, plus the CRM automations credit repair businesses use every day — follow-ups, reminders, and handoffs you approve before anything goes out.",
+    "headline": "Put Galaxy on your phones before the next busy week.",
+    "subhead": "Conquest AI sets up Galaxy, your AI receptionist, plus the CRM automations credit repair businesses use every day — follow-ups, reminders, and handoffs you approve before anything goes out.",
     "regularPrice": "PLACEHOLDER",
     "promoPrice": "PLACEHOLDER",
     "currency": "USD",
@@ -36,7 +36,7 @@
   },
   "features": [
     {
-      "title": "Grace on your phones",
+      "title": "Galaxy on your phones",
       "body": "An AI receptionist that answers, qualifies, and books — using your scripts and rules."
     },
     {
@@ -45,7 +45,7 @@
     },
     {
       "title": "Setup done with you",
-      "body": "We configure Grace and the workflows with your team, then hand you the controls."
+      "body": "We configure Galaxy and the workflows with your team, then hand you the controls."
     },
     {
       "title": "You stay in charge",
@@ -66,17 +66,17 @@
     {
       "n": "3",
       "title": "Onboarding call",
-      "body": "We schedule setup for Grace and your CRM automations. You approve every message before anything goes live."
+      "body": "We schedule setup for Galaxy and your CRM automations. You approve every message before anything goes live."
     }
   ],
   "faq": [
     {
-      "q": "What is Grace?",
-      "a": "Grace is Conquest AI's AI receptionist. She answers calls for credit repair businesses using the scripts and booking rules you set."
+      "q": "What is Galaxy?",
+      "a": "Galaxy is Conquest AI's AI receptionist. She answers calls for credit repair businesses using the scripts and booking rules you set."
     },
     {
       "q": "Does this replace my CRM?",
-      "a": "No. We connect Grace and automations to your CRM. You keep your existing contacts and pipelines."
+      "a": "No. We connect Galaxy and automations to your CRM. You keep your existing contacts and pipelines."
     },
     {
       "q": "Will anything message my clients without my OK?",
